@@ -1,0 +1,52 @@
+# Service Account
+service-account-key.json
+
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Built output
+dist/
+build/
+test/load/results/
+test/load/results
+test/harness/results/
+test/harness/results
+
+# Environment variables
+.env
+.env.*
+!.env.example
+!.env.test.example
+!.env.dialogflow.example
+
+# Log files
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Coverage directory used by tools like istanbul
+coverage/
+
+# Editor directories and files
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Google Cloud credentials
+*.json
+
+# AI files
+CLAUDE.md
+.claude/
+
+# Temporary files
+tmp/
+temp/
+
+# Tests
+.nyc_output/
